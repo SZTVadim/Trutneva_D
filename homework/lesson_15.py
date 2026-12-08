@@ -1,5 +1,5 @@
 def find_log_entries(log_type):
-    with open("data_test/application.log", "r") as log_file:
+    with open("../data_test/application.log", "r") as log_file:
         for line in log_file:
             if log_type in line:
                 print(line.strip())
